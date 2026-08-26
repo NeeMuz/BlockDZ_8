@@ -1,0 +1,55 @@
+{
+  "Chain": [
+    {
+      "Index": 0,
+      "Timestamp": "2026-08-23T11:11:49.40643+03:00",
+      "Transactions": [
+        {
+          "From": "SYSTEM",
+          "To": "GENESIS",
+          "Amount": 0,
+          "Fee": 0,
+          "ExpirationDate": "2026-08-24T08:11:49.4063646Z",
+          "Signature": "",
+          "SenderPublicKey": ""
+        }
+      ],
+      "Hash": "0009af01400051f97723d5518b30b7ae519bbd7919dbc0479b7523f7da965d1b",
+      "PrevHash": "0",
+      "Nonce": 77,
+      "MiningDuration": 0,
+      "Difficulty": 3
+    },
+    {
+      "Index": 1,
+      "Timestamp": "2026-08-23T11:11:59.2010139+03:00",
+      "Transactions": [
+        {
+          "From": "SYSTEM",
+          "To": "62f2d1ced610e43a26fcf5fad3ee588dac8392cb",
+          "Amount": 50,
+          "Fee": 0,
+          "ExpirationDate": "2026-08-24T08:11:59.200909Z",
+          "Signature": "",
+          "SenderPublicKey": ""
+        }
+      ],
+      "Hash": "0005f3a017e59f5d152824960edc74a111d3669d077f952235846e1654907fe5",
+      "PrevHash": "0009af01400051f97723d5518b30b7ae519bbd7919dbc0479b7523f7da965d1b",
+      "Nonce": 339,
+      "MiningDuration": 1,
+      "Difficulty": 3
+    }
+  ],
+  "PendingTransactions": [
+    {
+      "From": "62f2d1ced610e43a26fcf5fad3ee588dac8392cb",
+      "To": "9d132b73741abd12baa73fc1e5d1c55b02915279",
+      "Amount": 15,
+      "Fee": 1,
+      "ExpirationDate": "2026-08-24T08:12:00.2589008Z",
+      "Signature": "PJ8QxSiSU\u002B8FpjXSxhPBRQscbBSnxJ6Y1LPwlKB8tE\u002BHYrjyGUth1k6mAdHAxDGMjzRFoHQuUTqRjb9CsJJR5g==",
+      "SenderPublicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaGVftPPh2ak3pdzjXjEDpHrw4j390QFaqHDo5FNZxsN5ROQPUKaFvFUvTAfJWKmiooTyMW79wUczmN4U6pfQcg=="
+    }
+  ]
+}

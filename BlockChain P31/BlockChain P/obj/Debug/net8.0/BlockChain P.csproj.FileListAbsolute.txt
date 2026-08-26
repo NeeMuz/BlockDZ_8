@@ -1,0 +1,176 @@
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.exe
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.deps.json
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.runtimeconfig.json
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfoInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfo.cs
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\refint\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.genruntimeconfig.cache
+C:\Users\germa\OneDrive\Рабочий стол\BlockChain P31\BlockChain P\obj\Debug\net8.0\ref\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\appsettings.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.staticwebassets.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.exe
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.deps.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.runtimeconfig.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Blobs.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Common.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.IO.Hashing.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.AssemblyReference.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfoInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfo.cs
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\scopedcss\bundle\BlockChain P.styles.css
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockCha.D5E56585.Up2Date
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\refint\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.genruntimeconfig.cache
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\ref\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ORG\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\appsettings.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.staticwebassets.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.exe
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.deps.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.runtimeconfig.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Blobs.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Common.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.IO.Hashing.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.AssemblyReference.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfoInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfo.cs
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\scopedcss\bundle\BlockChain P.styles.css
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockCha.D5E56585.Up2Date
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\refint\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.genruntimeconfig.cache
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\ref\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\ghgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\appsettings.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.staticwebassets.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.exe
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.deps.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.runtimeconfig.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Blobs.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Common.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.IO.Hashing.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.AssemblyReference.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfoInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfo.cs
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\scopedcss\bundle\BlockChain P.styles.css
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockCha.D5E56585.Up2Date
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\refint\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.genruntimeconfig.cache
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\ref\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\JHkjh\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\appsettings.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.staticwebassets.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.exe
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.deps.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.runtimeconfig.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Blobs.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Azure.Storage.Common.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.ClientModel.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.IO.Hashing.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.AssemblyReference.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfoInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfo.cs
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\scopedcss\bundle\BlockChain P.styles.css
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\swae.build.ex.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockCha.D5E56585.Up2Date
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\refint\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.genruntimeconfig.cache
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\ref\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\Hgas\BlockChain P31\BlockChain P\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.exe
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.deps.json
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.runtimeconfig.json
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\bin\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfoInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.AssemblyInfo.cs
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\refint\BlockChain P.dll
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.pdb
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\BlockChain P.genruntimeconfig.cache
+C:\Users\germa\OneDrive\Рабочий стол\asdasd\BlockChain P31\BlockChain P\obj\Debug\net8.0\ref\BlockChain P.dll
